@@ -1,0 +1,11 @@
+# Build & distribution artifacts
+build/
+dist/
+*.pyc
+__pycache__/
+
+# Local secrets & scratch scripts
+github_token.txt
+scratch_*.py
+search_counters.py
+smoke_test.py
